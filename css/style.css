@@ -1,0 +1,233 @@
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* === Warna utama === */
+:root {
+  --primary: #3b82f6;
+  --secondary: #9333ea;
+  --bg-light: #f9fafb;
+  --text-dark: #1f2937;
+}
+
+/* === Navbar === */
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  /* Membulatkan bentuk */
+  object-fit: cover;
+  /* Menjaga proporsi gambar */
+  border: 2px solid white;
+  /* Tambahan opsional, biar terlihat rapi di navbar */
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+  border-bottom: 2px solid white;
+}
+
+/* === Hero Section === */
+.hero {
+  background: linear-gradient(135deg, #3b82f6, #9333ea);
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.hero-content span {
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.1em;
+}
+
+/* === Section umum === */
+.section {
+  padding: 70px 20px;
+  text-align: center;
+  background-color: var(--bg-light);
+}
+
+.section:nth-child(even) {
+  background-color: white;
+}
+
+.section h2 {
+  color: var(--text-dark);
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+/* === Portfolio Cards === */
+.portfolio-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  width: 260px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+/* === Message Us === */
+.message-section {
+  background: linear-gradient(135deg, #f0f9ff, #e0e7ff);
+}
+
+.message-form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  max-width: 420px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message-form label {
+  text-align: left;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.message-form input,
+.message-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95em;
+}
+
+.message-form input:focus,
+.message-form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.3);
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+button {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+/* === Output Pesan === */
+#output {
+  margin-top: 30px;
+  background-color: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  padding: 20px;
+  border-radius: 10px;
+  display: none;
+  text-align: left;
+  max-width: 450px;
+  margin-inline: auto;
+  color: #065f46;
+}
+
+/* === Footer === */
+footer {
+  background-color: #111827;
+  color: #9ca3af;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
+
+/* === Responsif === */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.6em;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .message-form {
+    width: 90%;
+  }
+}

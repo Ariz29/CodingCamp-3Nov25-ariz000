@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Ariz Fadilah Tanjung</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <img src="gambar.jpg" alt="Logo" class="logo">
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#profile">Our Profile</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#message">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="section hero">
+    <div class="hero-content">
+      <h1>Halo 👋, Saya <span>Ariz Fadilah Tanjung</span></h1>
+      <p>Mahasiswa Matematika yang gemar mengeksplorasi data, AI, dan pengembangan web modern.</p>
+    </div>
+  </section>
+
+  <!-- ===== OUR PROFILE ===== -->
+  <section id="profile" class="section">
+    <h2>Our Profile</h2>
+    <p>
+      Saya memiliki latar belakang di bidang Matematika dan Rekayasa Perangkat Lunak,
+      dengan minat kuat pada pemodelan data, pembelajaran mesin, serta visualisasi hasil penelitian.
+    </p>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section id="portfolio" class="section">
+    <h2>Portfolio</h2>
+    <div class="portfolio-container">
+      <div class="card">
+        <h3>Analisis Protein dengan GRU</h3>
+        <p>Proyek deep learning untuk analisis data protein dari PDB.</p>
+      </div>
+      <div class="card">
+        <h3>Prediksi Harga Saham</h3>
+        <p>Model prediksi time series KLBF & MERK menggunakan TCN.</p>
+      </div>
+      <div class="card">
+        <h3>Web Dashboard</h3>
+        <p>Aplikasi interaktif berbasis Streamlit untuk prediksi kesehatan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MESSAGE US ===== -->
+  <section id="message" class="section message-section">
+    <h2>Message Us</h2>
+    <form id="messageForm" class="message-form">
+      <label for="name">Nama:</label>
+      <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+
+      <label for="birth">Tanggal Lahir:</label>
+      <input type="date" id="birth" required>
+
+      <label>Jenis Kelamin:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+        <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+      </div>
+
+      <label for="messageText">Pesan:</label>
+      <textarea id="messageText" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+
+    <div id="output"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 Ariz Fadilah Tanjung. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
